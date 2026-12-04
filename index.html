@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Sidequest ist jetzt Lodestar</title>
+<!-- Umzug von Sidequest (cyb3rshade.github.io/sidequest) zu Lodestar (lodestar.ottaris.com).
+     Leitet mit Pfad, Suchteil und #-Teil (Teilen-Link) weiter und nimmt Merkliste, Einstellungen, Plan und letzte Route einmalig mit.
+     Die Daten reisen im #-Teil der Adresse (geht nie an einen Server) als #umzug=<base64url(JSON)>[&<alter #-Teil>].
+     Die neue App prüft sie streng und überschreibt nichts Vorhandenes (apps/lodestar/web/js/umzug.js).
+     Dieselbe Datei liegt als 404.html, damit auch tiefere Pfade weiterleiten. -->
+<script src="umzug.js"></script>
+<style>
+  body{font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;padding:40px 20px;background:#F8F3EA;color:#091226}
+  main{max-width:34rem;margin:0 auto}
+  h1{font-size:1.5rem;margin:0 0 .5rem}
+  a{color:#2F6699;font-weight:700}
+  .hinweis{margin-top:1.5rem;padding:14px 16px;border-radius:14px;background:#EFE7D6;font-size:.95rem}
+  @media (prefers-color-scheme:dark){body{background:#091226;color:#F4F8FF}a{color:#6FA6D2}.hinweis{background:#162546}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Sidequest heißt jetzt Lodestar</h1>
+  <p>Die App ist umgezogen und gehört jetzt zu Ottaris. Du wirst weitergeleitet. Deine Merkliste und Einstellungen kommen mit.</p>
+  <p><a href="https://lodestar.ottaris.com/" id="neu">Zur neuen Adresse: lodestar.ottaris.com</a></p>
+  <p class="hinweis">Hast du die App auf dem Home-Bildschirm? Füge sie unter der neuen Adresse noch einmal hinzu und lösche die alte. Auf dem iPhone ändert sich der Name einer installierten App nicht von selbst.</p>
+</main>
+</body>
+</html>

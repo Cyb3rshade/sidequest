@@ -1,3 +1,10 @@
+# CLAUDE.md – Sidequest (Archiv)
+
+**Dieses Repo ist nur noch eine Weiterleitung auf Lodestar (`https://lodestar.ottaris.com/`).** Die App wurde am 2.12.2026 zu *Lodestar by Ottaris* umgebaut und lebt im Repo `Lodestar` (im Workspace `apps/lodestar/`). Hier nichts weiterentwickeln. Veröffentlicht werden `index.html`, `404.html`, `sw.js` und `umzug.js` über `.github/workflows/pages.yml`. Die alte App steht im Git-Verlauf (letzter Stand vor dem Umzug: Commit `e854875`).
+
+---
+(Alter Inhalt der Datei, nur als Archiv)
+
 # CLAUDE.md – Sidequest by Cybershade
 
 Arbeitsanweisungen für Claude Code in diesem Repo. Die Entstehungsgeschichte und alle Entscheidungen stehen in `UEBERGABE-SIDEQUEST.md`.
